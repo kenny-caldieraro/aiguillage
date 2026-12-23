@@ -1,0 +1,12 @@
+@font-face{font-family:Lilita;src:url(lilita.ttf);font-display:swap}
+*{box-sizing:border-box}body{margin:0;font:400 1.1rem/1.6 -apple-system,system-ui,sans-serif;color:#16304f;background:#fff8ea}
+a{color:#b3261b}a:focus-visible{outline:3px solid #f7b52c;outline-offset:3px}
+h1,h2{font-family:Lilita,system-ui,sans-serif;font-weight:400;line-height:1.1}
+img{display:block;max-width:100%}
+.hero{height:min(78svh,760px);background:#7fc4f5 url(img/accueil.jpg) center/cover}
+.bloc{width:min(1080px,100% - 40px);margin:0 auto}
+.intro{text-align:center;padding:48px 0 20px}.intro h1{font-size:clamp(2rem,6vw,3.6rem);margin:0 0 14px;text-wrap:balance}
+.intro p{max-width:56ch;margin:0 auto 14px}.bientot{font-weight:700}
+.vues{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;padding:28px 0 60px}.vues img{width:100%;height:auto;border-radius:22px}
+.texte{max-width:680px;padding:40px 0 60px}.texte h1{font-size:2.4rem}.texte h2{font-size:1.5rem;margin-top:1.8em}
+footer{background:#16304f;color:#fff;padding:26px 0;text-align:center}footer a{color:#ffd15c;margin:0 10px}@media(max-width:700px){.hero{height:auto;aspect-ratio:900/1100;background:#7fc4f5 url(img/accueil-tel.jpg) center top/cover}}
