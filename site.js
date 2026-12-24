@@ -1,6 +1,6 @@
 // PIECES : id -> [nom, largeur, hauteur, longueur entre tampons, débord avant, images de roue, tête ?, son]
 const calme = matchMedia("(prefers-reduced-motion:reduce)").matches, $ = s => document.querySelector(s);
-const JEU = 3.5, SOUS = 30.8, TOUR = 12.44; // espace entre véhicules, marge sous les rails, avance par image de roue
+const JEU = 3.5, SOUS = 41, TOUR = 12.44; // espace entre véhicules, marge sous les rails, avance par image de roue
 const url = id => `url(media/pieces/${id}.webp)`;
 
 // --- vidéos : chargées et lancées seulement quand on les voit

@@ -142,7 +142,7 @@ footer{background:var(--encre);color:#fff;padding:26px var(--bord);display:flex;
 .texte{width:min(680px,100% - 40px);margin:0 auto;padding:48px 0 70px}.texte h1{font-size:clamp(2.2rem,6vw,3.2rem)}.texte h2{font-size:1.7rem;margin:1.5em 0 .4em}.texte p{margin:0 0 1em}
 
 @media(max-width:1000px){
-.chantier{grid-template-columns:1fr;padding-right:0}.chantier>div{padding-right:var(--bord)}
+.chantier{grid-template-columns:1fr;padding-right:var(--bord)}.chantier video{border-radius:22px}
 .mondes ul{grid-template-columns:repeat(2,1fr);gap:22px 14px}
 .promesses,.questions>div{grid-template-columns:1fr 1fr}
 }
