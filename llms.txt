@@ -1,0 +1,26 @@
+# Aiguillage, trains miniatures
+
+> Jeu de train pour enfants dès 6 ans : pose des rails, bâtis en cubes, compose ton train et monte en cabine. Sans pub ni abonnement, jouable sans savoir lire.
+
+## C'est quoi, Aiguillage ?
+Un jeu de trains miniatures en 3D pour iPhone, iPad et Android. On trace des voies du bout du doigt, on construit un monde en cubes, on compose ses trains avec 11 têtes et 29 wagons, puis on les conduit depuis la cabine.
+
+## À partir de quel âge peut-on y jouer ?
+Il est pensé pour les 6 à 8 ans, et les grands s'y amusent aussi. Pas besoin de savoir lire : les consignes sont lues à voix haute.
+
+## Est-ce que le jeu est gratuit ?
+Oui pour commencer, sans limite de temps. Un seul achat de 4,99 € ouvre tout le reste, à vie. Il n'y a pas d'abonnement, et l'achat est derrière une question réservée aux parents.
+
+## Y a-t-il de la publicité ou une collecte de données ?
+Non. Aucune publicité, aucune mesure d'audience, aucun compte à créer. Les maquettes restent sur l'appareil, avec une copie dans ton iCloud sur iPhone et iPad si iCloud est activé.
+
+## Faut-il une connexion internet ?
+Non, on joue sans connexion : en voiture, en avion et dans le train. Il en faut une seulement pour l'achat.
+
+## Que peut-on faire à part poser des rails ?
+Bâtir avec 26 sortes de cubes, poser 58 jouets et décors, tracer des routes et des rivières, faire tomber la nuit ou la neige, résoudre 20 défis, gagner 36 autocollants et faire grandir des villages en mode Compagnie.
+
+## Liens
+- [Site](https://kenny-caldieraro.github.io/aiguillage/)
+- [Confidentialité](https://kenny-caldieraro.github.io/aiguillage/confidentialite.html)
+- Contact : contact@webplayground.fr

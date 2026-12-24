@@ -3,25 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aiguillage, trains miniatures</title>
-<meta name="description" content="Pose des rails, bâtis ton monde en cubes et conduis tes trains. Un jeu de maquette ferroviaire pour les enfants et les grands.">
-<meta property="og:title" content="Aiguillage">
-<meta property="og:description" content="Pose des rails, bâtis ton monde en cubes et conduis tes trains. Un jeu de maquette ferroviaire pour les enfants et les grands.">
+<title>Aiguillage : jeu de train et de maquette pour enfants</title>
+<meta name="description" content="Jeu de train pour enfants dès 6 ans : pose des rails, bâtis en cubes, compose ton train et monte en cabine. Sans pub ni abonnement, jouable sans savoir lire.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aiguillage : jeu de train et de maquette pour enfants">
+<meta property="og:description" content="Jeu de train pour enfants dès 6 ans : pose des rails, bâtis en cubes, compose ton train et monte en cabine. Sans pub ni abonnement, jouable sans savoir lire.">
+<meta property="og:url" content="https://kenny-caldieraro.github.io/aiguillage/">
 <meta property="og:image" content="https://kenny-caldieraro.github.io/aiguillage/img/partage.jpg">
-<meta name="theme-color" content="#54a8f2">
-<link rel="icon" href="icon.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le logo Aiguillage au-dessus d'un train à vapeur rouge, une grande roue derrière lui">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Aiguillage">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kenny-caldieraro.github.io/aiguillage/">
+<meta name="theme-color" content="#4f9fea">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="sitemap" href="sitemap.xml" type="application/xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://kenny-caldieraro.github.io/aiguillage/#site", "url": "https://kenny-caldieraro.github.io/aiguillage/", "name": "Aiguillage", "inLanguage": "fr"}, {"@type": ["VideoGame", "MobileApplication"], "@id": "https://kenny-caldieraro.github.io/aiguillage/#jeu", "name": "Aiguillage, trains miniatures", "alternateName": "Aiguillage", "url": "https://kenny-caldieraro.github.io/aiguillage/", "description": "Jeu de train pour enfants dès 6 ans : pose des rails, bâtis en cubes, compose ton train et monte en cabine. Sans pub ni abonnement, jouable sans savoir lire.", "inLanguage": "fr", "image": "https://kenny-caldieraro.github.io/aiguillage/img/partage.jpg", "screenshot": ["https://kenny-caldieraro.github.io/aiguillage/media/chantier.webp", "https://kenny-caldieraro.github.io/aiguillage/media/nuit.webp", "https://kenny-caldieraro.github.io/aiguillage/media/cabine.webp"], "applicationCategory": "GameApplication", "genre": ["Simulation", "Construction", "Jeu de train"], "operatingSystem": "iOS, iPadOS, Android", "gamePlatform": ["iPhone", "iPad", "Android"], "playMode": "SinglePlayer", "audience": {"@type": "PeopleAudience", "suggestedMinAge": 6}, "isFamilyFriendly": true, "author": {"@type": "Person", "name": "Kenny Caldieraro"}, "offers": [{"@type": "Offer", "name": "Version gratuite", "price": "0", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "Jeu complet, achat unique", "price": "4.99", "priceCurrency": "EUR"}]}, {"@type": "FAQPage", "@id": "https://kenny-caldieraro.github.io/aiguillage/#questions", "mainEntity": [{"@type": "Question", "name": "C'est quoi, Aiguillage ?", "acceptedAnswer": {"@type": "Answer", "text": "Un jeu de trains miniatures en 3D pour iPhone, iPad et Android. On trace des voies du bout du doigt, on construit un monde en cubes, on compose ses trains avec 11 têtes et 29 wagons, puis on les conduit depuis la cabine."}}, {"@type": "Question", "name": "À partir de quel âge peut-on y jouer ?", "acceptedAnswer": {"@type": "Answer", "text": "Il est pensé pour les 6 à 8 ans, et les grands s'y amusent aussi. Pas besoin de savoir lire : les consignes sont lues à voix haute."}}, {"@type": "Question", "name": "Est-ce que le jeu est gratuit ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui pour commencer, sans limite de temps. Un seul achat de 4,99 € ouvre tout le reste, à vie. Il n'y a pas d'abonnement, et l'achat est derrière une question réservée aux parents."}}, {"@type": "Question", "name": "Y a-t-il de la publicité ou une collecte de données ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Aucune publicité, aucune mesure d'audience, aucun compte à créer. Les maquettes restent sur l'appareil, avec une copie dans ton iCloud sur iPhone et iPad si iCloud est activé."}}, {"@type": "Question", "name": "Faut-il une connexion internet ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, on joue sans connexion : en voiture, en avion et dans le train. Il en faut une seulement pour l'achat."}}, {"@type": "Question", "name": "Que peut-on faire à part poser des rails ?", "acceptedAnswer": {"@type": "Answer", "text": "Bâtir avec 26 sortes de cubes, poser 58 jouets et décors, tracer des routes et des rivières, faire tomber la nuit ou la neige, résoudre 20 défis, gagner 36 autocollants et faire grandir des villages en mode Compagnie."}}]}]}</script>
+<link rel="preload" href="lilita.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="hero" role="img" aria-label="Aiguillage : une locomotive rouge devant une grande roue et un château"></div>
-<main class="bloc">
-<div class="intro"><h1>Construis, conduis, invente !</h1>
-<p>Trace une voie du bout du doigt, pose un train, et ta maquette prend vie. Construis des viaducs et des châteaux, invente un train dragon, puis monte dans la cabine.</p>
-<p>Gratuit pour commencer, avec un seul achat à vie pour tout ouvrir. Sans publicité, sans abonnement et sans collecte de données.</p>
-<p class="bientot">Bientôt sur iPhone, iPad et Android.</p></div>
-<div class="vues"><img src="img/02-chateau.jpg" alt="Un château en cubes à côté de la voie" width="540" height="1173" loading="lazy"><img src="img/03-atelier.jpg" alt="L'atelier où l'on compose son train" width="540" height="1173" loading="lazy"><img src="img/04-jouets.jpg" alt="Animaux, manèges et fusées à poser" width="540" height="1173" loading="lazy"><img src="img/05-cabine.jpg" alt="La vue depuis la cabine du conducteur" width="540" height="1173" loading="lazy"><img src="img/07-nuit.jpg" alt="Le village éclairé la nuit" width="540" height="1173" loading="lazy"><img src="img/08-noel.jpg" alt="La maquette sous la neige" width="540" height="1173" loading="lazy"></div>
-<div class="texte"><h2>Besoin d'aide ?</h2><p>Une question, un problème, une idée : <a href="mailto:contact@webplayground.fr">contact@webplayground.fr</a></p></div>
+<a class="saut" href="#atelier">Aller au contenu</a>
+<header class="accueil">
+<picture><source media="(max-width:700px)" srcset="media/voyage-tel.webp"><img src="media/voyage.webp" alt="Une locomotive à vapeur rouge et ses wagons devant une grande roue" width="1920" height="1080" fetchpriority="high"></picture>
+<video data-film data-grand="media/voyage.mp4" data-tel="media/voyage-tel.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+<nav aria-label="Dans la page"><a href="#atelier">L'atelier</a><a href="#mondes">Les mondes</a><a href="#parents">Côté parents</a></nav>
+<div class="titre">
+<img src="media/logo.webp" alt="Aiguillage" width="1000" height="334">
+<h1>La maquette de trains que ton enfant construit, et que tu vas lui piquer.</h1>
+<div class="appel"><a class="bouton" href="#atelier">Composer un train</a><p>Bientôt sur iPhone, <br>iPad et Android</p></div>
+</div>
+</header>
+<main>
+
+<section class="atelier" id="atelier" aria-labelledby="t-atelier">
+<div class="quai">
+<div class="large"><div><h2 id="t-atelier">Compose ton train</h2><p>Accroche des wagons, puis touche ton train : il répond.</p></div>
+<div class="gestes"><button class="bouton" id="siffle" type="button">Siffler</button><button class="bouton clair" id="surprise" type="button">Surprise</button><button class="bouton clair" id="decroche" type="button">Décrocher</button></div></div>
+<div class="decor loin"></div><div class="decor pres"></div><div class="decor sol"></div><div class="decor ballast"></div><div class="decor voie"></div>
+<div class="train" id="train"></div>
+</div>
+<div class="reserve large">
+<h3>11 têtes de train</h3><div class="choix" id="tetes"></div>
+<h3>29 wagons</h3><div class="choix" id="wagons"></div>
+<p class="saut" id="annonce" aria-live="polite"></p>
+</div>
+</section>
+
+<section class="chantier" aria-labelledby="t-chantier">
+<div><h2 id="t-chantier">Un château, <span class="fixe">cube par cube</span></h2>
+<p>26 sortes de cubes à empiler : pierre, brique, verre, or, diamant. Et si une colline est sur le chemin, les rails grimpent dessus.</p>
+<div class="cubes" aria-hidden="true"><i style="background-position-x:0.000%"></i><i style="background-position-x:9.091%"></i><i style="background-position-x:18.182%"></i><i style="background-position-x:27.273%"></i><i style="background-position-x:36.364%"></i><i style="background-position-x:45.455%"></i><i style="background-position-x:54.545%"></i><i style="background-position-x:63.636%"></i><i style="background-position-x:72.727%"></i><i style="background-position-x:81.818%"></i><i style="background-position-x:90.909%"></i><i style="background-position-x:100.000%"></i></div></div>
+<video data-film muted loop playsinline preload="none" poster="media/chantier.webp" aria-hidden="true" tabindex="-1"><source src="media/chantier.mp4" type="video/mp4"></video>
+</section>
+
+<section class="saisons" data-vue="jour" aria-labelledby="t-saisons">
+<div class="large"><h2 id="t-saisons">Le village change avec toi</h2>
+<div class="vues" role="group" aria-label="Choisir le moment"><button type="button" data-v="jour" aria-pressed="true">Le jour</button><button type="button" data-v="automne" aria-pressed="false">L'automne</button><button type="button" data-v="hiver" aria-pressed="false">L'hiver</button><button type="button" data-v="nuit" aria-pressed="false">La nuit</button></div></div>
+<div class="fenetre"><picture data-v="jour" class=vue><source media="(max-width:700px)" srcset="media/jour-tel.webp"><img src="media/jour.webp" alt="Le village en plein jour, un train à vapeur vert au premier plan" width="2000" height="1125" loading="lazy"></picture><picture data-v="automne"><source media="(max-width:700px)" srcset="media/automne-tel.webp"><img src="media/automne.webp" alt="Le même village en automne, arbres orange" width="2000" height="1125" loading="lazy"></picture><picture data-v="hiver"><source media="(max-width:700px)" srcset="media/hiver-tel.webp"><img src="media/hiver.webp" alt="Le même village sous la neige" width="2000" height="1125" loading="lazy"></picture><picture data-v="nuit"><source media="(max-width:700px)" srcset="media/nuit-tel.webp"><img src="media/nuit.webp" alt="Le même village la nuit, fenêtres et wagons éclairés" width="2000" height="1125" loading="lazy"></picture></div>
+</section>
+
+<section class="cabine" aria-labelledby="t-cabine">
+<video data-film muted loop playsinline preload="none" poster="media/cabine.webp" aria-hidden="true" tabindex="-1"><source src="media/cabine.mp4" type="video/mp4"></video>
+<div><h2 id="t-cabine">Monte dans la cabine</h2><p>Et traverse le monde que tu viens de fabriquer.</p></div>
+</section>
+
+<section class="mondes large" id="mondes" aria-labelledby="t-mondes">
+<header><h2 id="t-mondes">8 mondes pour démarrer</h2><p>Prends une maquette déjà lancée et transforme-la, ou pars d'une table vide.</p></header>
+<ul><li><div><img src="media/mondes/boucle.webp" alt="Le monde « La boucle » vu de haut" width="800" height="500" loading="lazy"></div><h3>La boucle</h3></li>
+<li><div><img src="media/mondes/village.webp" alt="Le monde « Le village » vu de haut" width="800" height="500" loading="lazy"></div><h3>Le village</h3></li>
+<li><div><img src="media/mondes/ile.webp" alt="Le monde « L'île » vu de haut" width="800" height="500" loading="lazy"></div><h3>L'île</h3></li>
+<li><div><img src="media/mondes/montagne.webp" alt="Le monde « La montagne » vu de haut" width="800" height="500" loading="lazy"></div><h3>La montagne</h3></li>
+<li><div><img src="media/mondes/fete.webp" alt="Le monde « La fête » vu de haut" width="800" height="500" loading="lazy"></div><h3>La fête</h3></li>
+<li><div><img src="media/mondes/noel.webp" alt="Le monde « Noël » vu de haut" width="800" height="500" loading="lazy"></div><h3>Noël</h3></li>
+<li><div><img src="media/mondes/chateau.webp" alt="Le monde « Le château » vu de haut" width="800" height="500" loading="lazy"></div><h3>Le château</h3></li>
+<li><div><img src="media/mondes/vide.webp" alt="Le monde « Tout vide » vu de haut" width="800" height="500" loading="lazy"></div><h3>Tout vide</h3></li></ul>
+</section>
+
+<section class="jouets" aria-labelledby="t-jouets">
+<div class="large"><h2 id="t-jouets">58 jouets et décors à poser partout</h2>
+<div class="coffre" aria-hidden="true"><i style="background-position:0.000% 0.000%"></i><i style="background-position:11.111% 0.000%"></i><i style="background-position:22.222% 0.000%"></i><i style="background-position:33.333% 0.000%"></i><i style="background-position:44.444% 0.000%"></i><i style="background-position:55.556% 0.000%"></i><i style="background-position:66.667% 0.000%"></i><i style="background-position:77.778% 0.000%"></i><i style="background-position:88.889% 0.000%"></i><i style="background-position:100.000% 0.000%"></i><i style="background-position:0.000% 20.000%"></i><i style="background-position:11.111% 20.000%"></i><i style="background-position:22.222% 20.000%"></i><i style="background-position:33.333% 20.000%"></i><i style="background-position:44.444% 20.000%"></i><i style="background-position:55.556% 20.000%"></i><i style="background-position:66.667% 20.000%"></i><i style="background-position:77.778% 20.000%"></i><i style="background-position:88.889% 20.000%"></i><i style="background-position:100.000% 20.000%"></i><i style="background-position:0.000% 40.000%"></i><i style="background-position:11.111% 40.000%"></i><i style="background-position:22.222% 40.000%"></i><i style="background-position:33.333% 40.000%"></i><i style="background-position:44.444% 40.000%"></i><i style="background-position:55.556% 40.000%"></i><i style="background-position:66.667% 40.000%"></i><i style="background-position:77.778% 40.000%"></i><i style="background-position:88.889% 40.000%"></i><i style="background-position:100.000% 40.000%"></i><i style="background-position:0.000% 60.000%"></i><i style="background-position:11.111% 60.000%"></i><i style="background-position:22.222% 60.000%"></i><i style="background-position:33.333% 60.000%"></i><i style="background-position:44.444% 60.000%"></i><i style="background-position:55.556% 60.000%"></i><i style="background-position:66.667% 60.000%"></i><i style="background-position:77.778% 60.000%"></i><i style="background-position:88.889% 60.000%"></i><i style="background-position:100.000% 60.000%"></i><i style="background-position:0.000% 80.000%"></i><i style="background-position:11.111% 80.000%"></i><i style="background-position:22.222% 80.000%"></i><i style="background-position:33.333% 80.000%"></i><i style="background-position:44.444% 80.000%"></i><i style="background-position:55.556% 80.000%"></i><i style="background-position:66.667% 80.000%"></i><i style="background-position:77.778% 80.000%"></i><i style="background-position:88.889% 80.000%"></i><i style="background-position:100.000% 80.000%"></i><i style="background-position:0.000% 100.000%"></i><i style="background-position:11.111% 100.000%"></i><i style="background-position:22.222% 100.000%"></i><i style="background-position:33.333% 100.000%"></i><i style="background-position:44.444% 100.000%"></i><i style="background-position:55.556% 100.000%"></i><i style="background-position:66.667% 100.000%"></i><i style="background-position:77.778% 100.000%"></i></div></div>
+</section>
+
+<section class="parents" id="parents" aria-labelledby="t-parents">
+<div class="large"><div class="tete"><h2 id="t-parents">Côté parents</h2><p>Les consignes sont lues à voix haute, on joue sans savoir lire. Rien ne peut mal tourner : tout s'annule.</p></div>
+<div class="offres">
+<div><h3>Pour commencer</h3><p class="prix">Gratuit</p><p>Une maquette, 3 mondes, 7 trains, 10 cubes, 18 jouets et 5 défis. Sans limite de temps.</p></div>
+<div><h3>Le jeu complet</h3><p class="prix">4,99 €</p><p>Un seul achat, à vie : l'atelier, les 8 mondes, 6 maquettes à garder, tous les cubes et jouets, 20 défis et le mode Compagnie.</p></div>
+</div>
+<ul class="promesses"><li>Aucune publicité</li><li>Aucun abonnement, aucun compte</li><li>Aucune donnée collectée</li><li>Se joue sans connexion, même en train</li></ul></div>
+</section>
+
+<section class="questions large" id="questions" aria-labelledby="t-questions">
+<h2 id="t-questions">Questions de parents</h2>
+<div><article><h3>C'est quoi, Aiguillage ?</h3><p>Un jeu de trains miniatures en 3D pour iPhone, iPad et Android. On trace des voies du bout du doigt, on construit un monde en cubes, on compose ses trains avec 11 têtes et 29 wagons, puis on les conduit depuis la cabine.</p></article><article><h3>À partir de quel âge peut-on y jouer ?</h3><p>Il est pensé pour les 6 à 8 ans, et les grands s'y amusent aussi. Pas besoin de savoir lire : les consignes sont lues à voix haute.</p></article><article><h3>Est-ce que le jeu est gratuit ?</h3><p>Oui pour commencer, sans limite de temps. Un seul achat de 4,99 € ouvre tout le reste, à vie. Il n'y a pas d'abonnement, et l'achat est derrière une question réservée aux parents.</p></article><article><h3>Y a-t-il de la publicité ou une collecte de données ?</h3><p>Non. Aucune publicité, aucune mesure d'audience, aucun compte à créer. Les maquettes restent sur l'appareil, avec une copie dans ton iCloud sur iPhone et iPad si iCloud est activé.</p></article><article><h3>Faut-il une connexion internet ?</h3><p>Non, on joue sans connexion : en voiture, en avion et dans le train. Il en faut une seulement pour l'achat.</p></article><article><h3>Que peut-on faire à part poser des rails ?</h3><p>Bâtir avec 26 sortes de cubes, poser 58 jouets et décors, tracer des routes et des rivières, faire tomber la nuit ou la neige, résoudre 20 défis, gagner 36 autocollants et faire grandir des villages en mode Compagnie.</p></article></div>
+</section>
+
+<section class="depart" aria-label="Disponibilité">
+<img src="media/logo.webp" alt="Aiguillage" width="1000" height="334" loading="lazy">
+<h2>Bientôt en gare</h2>
+<p>Sur iPhone, iPad et Android.</p>
+<div class="decor pres"></div><div class="decor sol"></div><div class="decor ballast"></div><div class="decor voie"></div>
+<div class="train" id="train2" aria-hidden="true"></div>
+</section>
 </main>
-<footer><a href="./">Aiguillage</a><a href="confidentialite.html">Confidentialité</a><a href="mailto:contact@webplayground.fr">Contact</a></footer>
+<footer><a href="confidentialite.html">Confidentialité</a><a href="mailto:contact@webplayground.fr">contact@webplayground.fr</a></footer>
+<script>const PIECES={"vapeur":["Vapeur",436,192,422.4,8.6,12,1,"whistle"],"t_dragon":["Dragon",293,195,267.5,11.0,1,1,"rugit"],"t_licorne":["Licorne",286,210,267.5,4.4,1,1,"scintille"],"t_chat":["Chat",286,190,267.5,4.4,1,1,"miaou"],"t_coccinelle":["Coccinelle",286,185,267.5,4.4,1,1,"clochettes"],"western":["Western",452,198,422.4,24.6,12,1,"whistle"],"hst_head":["Grande vitesse",427,166,416.2,4.4,1,1,"horn_hst"],"elec":["Électrique",408,211,390.7,8.6,1,1,"horn_hst"],"diesel":["Diesel",387,166,362.6,12.2,1,1,"horn_diesel"],"railcar":["Autorail",394,180,383.7,4.4,1,1,"horn_diesel"],"metro_cab":["Métro",328,166,313.3,7.0,1,1,"horn_hst"],"w_autos":["Autos",250,139,232.3,8.6,1,0,""],"w_ballons":["Ballons",250,210,232.3,8.6,1,0,""],"w_bonbons":["Bonbons",250,184,232.3,8.6,1,0,""],"w_cadeaux":["Cadeaux",250,170,232.3,8.6,1,0,""],"w_chateau":["Château",250,208,232.3,8.6,1,0,""],"w_citrouille":["Citrouille",250,148,232.3,8.6,1,0,""],"w_dino":["Dinosaure",250,201,232.3,8.6,1,0,"rugit"],"w_disco":["Disco",250,187,232.3,8.6,1,0,"scintille"],"w_elephant":["Éléphant",250,191,232.3,8.6,1,0,"barrit"],"w_fleurs":["Fleurs",250,133,232.3,8.6,1,0,""],"w_fusee":["Fusée",250,206,232.3,8.6,1,0,"fusee"],"w_girafe":["Girafe",250,211,232.3,8.6,1,0,""],"w_glace":["Glace",250,180,232.3,8.6,1,0,"clochettes"],"w_grumes":["Troncs",250,158,232.3,8.6,1,0,""],"w_licorne":["Licorne",250,206,232.3,8.6,1,0,"scintille"],"w_mouton":["Moutons",250,144,232.3,8.6,1,0,"bee"],"w_musique":["Musique",250,174,232.3,8.6,1,0,"fanfare"],"w_noel":["Sapin de Noël",250,206,232.3,8.6,1,0,"clochettes"],"w_piscine":["Piscine",253,206,232.3,8.6,1,0,"plouf"],"w_vache":["Vache",250,161,232.3,8.6,1,0,"meuh"],"coach":["Voyageurs",342,173,327.4,6.9,1,0,""],"coach_modern":["Moderne",422,163,404.8,8.6,1,0,""],"coach_west":["Western",342,173,327.4,6.9,1,0,""],"hst_mid":["Grande vitesse",428,210,415.4,6.2,1,0,""],"metro_mid":["Métro",324,166,309.8,7.0,1,0,""],"wagon_box":["Bois",250,162,232.3,8.6,1,0,""],"wagon_container":["Conteneur",250,163,232.3,8.6,1,0,""],"wagon_open":["Sable",250,145,232.3,8.6,1,0,""],"wagon_tank":["Citerne",250,175,232.3,8.6,1,0,""]};</script>
+<script src="site.js"></script>
 </body>
 </html>
